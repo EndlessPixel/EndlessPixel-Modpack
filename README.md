@@ -1,6 +1,6 @@
 # EndlessPixel Modpack
 
-[![Minecraft Version](https://img.shields.io/badge/Minecraft-26.4~26.1.x%20|%201.21.11~1.21.8%20|%201.21.6%20|%201.21.4-00AA00?logo=minecraft)](https://www.minecraft.net)
+[![Minecraft Version](https://img.shields.io/badge/Minecraft-26.4.1~26.1%20|%201.21.11~1.21.8%20|%201.21.6%20|%201.21.4-00AA00?logo=minecraft)](https://www.minecraft.net)
 [![Fabric](https://img.shields.io/badge/Mod%20Loader-Fabric-5E9C41?logo=fabric&logoColor=white&style=flat-square)](https://fabricmc.net/)
 [![Modrinth Downloads](https://img.shields.io/modrinth/dt/endlesspixel-modpack?logo=modrinth&logoColor=white&style=flat-square&color=1bd96a)](https://modrinth.com/modpack/endlesspixel-modpack)
 [![Stars](https://img.shields.io/github/stars/EndlessPixel/EndlessPixel-Modpack?style=social)](https://github.com/EndlessPixel/EndlessPixel-Modpack/stargazers)
@@ -64,6 +64,12 @@ We try to release updates frequently, but actual intervals depend on available t
 - **Releases (Stable & Tested Builds)**: [GitHub Releases](https://github.com/EndlessPixel/EndlessPixel-Modpack/releases)
 - **Modrinth**: [Modrinth](https://modrinth.com/modpack/endlesspixel-modpack)
 - **Official Website**: [EndlessPixel Downloads](https://www.endlesspixel.cn/downloads/modpack)
+
+## Unofficial Listings
+**The following platforms are not officially submitted by the developers. They were found through search engines only, and their safety and authenticity cannot be guaranteed.**
+
+- https://modscraper.app/minecraft/mods/36170
+- https://moddex.gg/mod/endlesspixel-modpack
 
 ## Getting Support
 
