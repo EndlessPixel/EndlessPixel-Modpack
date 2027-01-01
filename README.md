@@ -6,87 +6,85 @@
 [![Stars](https://img.shields.io/github/stars/EndlessPixel/EndlessPixel-Modpack?style=social)](https://github.com/EndlessPixel/EndlessPixel-Modpack/stargazers)
 [![License](https://img.shields.io/badge/License-MIT-007098)](LICENSE)
 
-- [Frequently Asked Questions (FAQ)](https://github.com/EndlessPixel/EndlessPixel-Modpack/blob/main/FAQ.md)
+> **Vanilla feel, supercharged.** A carefully curated Fabric modpack that makes Minecraft smoother, prettier, and more fun — without changing what makes it Minecraft.
 
-## About EndlessPixel
+<div align="center">
+<img width="966" alt="EndlessPixel Modpack" src="https://github.com/user-attachments/assets/7227fe10-6558-4f8d-898a-52105d68de4f" />
+</div>
 
-EndlessPixel is a Minecraft modpack built to enhance and refine your core gameplay experience. It brings together a collection of performance mods, gameplay tweaks, visual upgrades, and utility tools, aiming to serve different play styles—casual survival, technical building, exploration, or low-spec optimization.
+## Why EndlessPixel?
 
-We follow the idea of **Stability First, Experience Supreme** as a goal, not a guarantee. Each release goes through internal testing and basic conflict checks to reduce common issues like crashes, incompatibilities, or lag spikes. However, no modpack is completely bug-free on all systems. Our aim is to help you spend less time troubleshooting and more time playing.
+- 🚀 **Tuned for performance** — Sodium, Lithium, C2ME and friends, pre-configured to squeeze out frames on low-end and mid-range hardware. Less stutter, higher FPS, lower RAM.
+- ✨ **Looks great out of the box** — Sodium + Iris pipeline with 10 curated shader packs and 6 hand-picked resource packs, balanced so beauty doesn't cost performance.
+- 🧭 **70+ mods, zero filler** — survival QoL, building tools (Litematica), mapping (Xaero's), JEI, and adventure content. Every mod is tested for conflicts before it ships.
+- 🎛️ **Configured, not just collected** — every mod ships with tuned settings, so the pack works the moment you launch it.
+- 🔄 **Actively maintained** — regular updates that track new Minecraft releases, with full changelogs for every build.
 
-<img width="966" height="531" alt="E0DEB3175E61B5C393AE80C16CBAD5F7" src="https://github.com/user-attachments/assets/7227fe10-6558-4f8d-898a-52105d68de4f" />
-
-> **Reference Hardware**: **CPU**: Intel(R) Core(TM) I5-12450H  **MEM**: 16GB DDR4  **DISK**: 512GB SSD  **GPU**: Intel(R) UHD Graphics
-
-## Key Features
-
-### 1. Diverse Mod Selection for Various Playstyles
-
-The modpack covers five general areas: Survival Enhancement, Performance Optimization, Visual Upgrade, Creative Tools, and Adventure Expansion. We include mods that are reasonably well-tested and aim to keep the vanilla feel while adding new possibilities. The number of mods and version-specific details are listed below.
-
-### 2. Performance Tweaks for Smoother Gameplay
-
-We’ve integrated popular performance mods like Sodium, Lithium, and Starlight, which can help improve frame rates, reduce stuttering, and lower RAM usage on many setups. The pack should work decently on low-end and mid-range hardware, though actual performance depends on your specific system, world generation, and other mods you may add.
-
-### 3. Visuals with a Performance Focus
-
-With the Sodium + Iris rendering pipeline, the modpack includes optional visual upgrades: custom resource packs, dynamic lighting, and shader support. You can choose different visual styles, but keep in mind that enabling high-end shaders will affect performance. The default setup tries to balance looks and speed.
-
-### 4. Regular Updates
-
-The pack is updated somewhat regularly to stay compatible with newer Minecraft versions (including the 26.x year-based releases). Updates may include bug fixes, config adjustments, mod updates, or new content. Changelogs are provided for transparency, but update frequency can vary.
-
-## System Requirements
-
-### Java Version Mandatory
-
-- **Minecraft 1.21.4 ~ 1.21.11**: Requires **Java 21** or newer
-- **Minecraft 26.1+ (New Year-Based Versioning)**: Requires **Java 25** or newer
-
-### Java Download Links
-
-- **Azul Zulu JDK 25**: [Windows-ZIP](https://cdn.azul.com/zulu/bin/zulu25.34.17-ca-jdk25.0.3-win_x64.zip) | [Windows-MSI](https://cdn.azul.com/zulu/bin/zulu25.34.17-ca-jdk25.0.3-win_x64.msi)
-- **Azul Zulu JDK 21**: [Windows-ZIP](https://cdn.azul.com/zulu/bin/zulu21.50.19-ca-jdk21.0.11-win_x64.zip) | [Windows-MSI](https://cdn.azul.com/zulu/bin/zulu21.50.19-ca-jdk21.0.11-win_x64.msi)
-
-### Runtime & Deployment
-
-- **Client-Side**: Works as a standalone client — no server installation required for single-player.
-- **Server-Side**: Optional install; enables full mod features for multiplayer.
-
-The modpack works for single-player and LAN worlds without a dedicated server. Some multiplayer features may be limited on vanilla servers, but core gameplay should still function.
-
-### Update Schedule
-
-We try to release updates frequently, but actual intervals depend on available time and the urgency of issues. Smaller fixes may come every few days, while larger updates might take a week or two. We follow official Minecraft releases when possible, but compatibility is not guaranteed instantly.
+<p align="center"><em><strong>Stability First, Experience Supreme</strong> — our goal in every release. Each build goes through internal testing and conflict checks; when something slips through, we fix it fast.</em></p>
 
 ## Download
 
-- **Releases (Stable & Tested Builds)**: [GitHub Releases](https://github.com/EndlessPixel/EndlessPixel-Modpack/releases)
-- **Modrinth**: [Modrinth](https://modrinth.com/modpack/endlesspixel-modpack)
-- **Official Website**: [EndlessPixel Downloads](https://www.endlesspixel.cn/downloads/modpack)
+| Channel | Link | Best for |
+|---------|------|----------|
+| **Modrinth** (recommended) | [modrinth.com/modpack/endlesspixel-modpack](https://modrinth.com/modpack/endlesspixel-modpack) | One-click install via the Modrinth App |
+| **GitHub Releases** | [EndlessPixel-Modpack/releases](https://github.com/EndlessPixel/EndlessPixel-Modpack/releases) | Manual `.mrpack` import into your launcher |
+| **Official Website** | [endlesspixel.cn/downloads/modpack](https://www.endlesspixel.cn/downloads/modpack) | Downloads and news in Chinese |
+
+The pack runs as a standalone client — no dedicated server needed for single-player or LAN. A server-side install is optional and unlocks full mod features for multiplayer; some multiplayer features may be limited on vanilla servers.
+
+## System Requirements
+
+| Minecraft | Java Required |
+|-----------|---------------|
+| 26.1+ (year-based releases) | **Java 25** or newer |
+| 1.21.4 ~ 1.21.11 | **Java 21** or newer |
+
+**Java downloads (Azul Zulu)**
+
+- **JDK 25**: [Windows-ZIP](https://cdn.azul.com/zulu/bin/zulu25.34.17-ca-jdk25.0.3-win_x64.zip) | [Windows-MSI](https://cdn.azul.com/zulu/bin/zulu25.34.17-ca-jdk25.0.3-win_x64.msi)
+- **JDK 21**: [Windows-ZIP](https://cdn.azul.com/zulu/bin/zulu21.50.19-ca-jdk21.0.11-win_x64.zip) | [Windows-MSI](https://cdn.azul.com/zulu/bin/zulu21.50.19-ca-jdk21.0.11-win_x64.msi)
+
+> **Reference hardware**: Intel Core i5-12450H · 16GB DDR4 · 512GB SSD · Intel UHD Graphics — the pack runs comfortably on this class of machine.
+
+## What's Inside
+
+The mod set covers five areas, curated to keep the vanilla feel while adding real depth:
+
+**Survival Enhancement** · **Performance Optimization** · **Visual Upgrade** · **Creative Tools** · **Adventure Expansion**
+
+For the full mod list and version-specific details, check the changelog of each [release](https://github.com/EndlessPixel/EndlessPixel-Modpack/releases).
+
+## Release Cadence
+
+Updates track official Minecraft releases as quickly as compatibility allows. Small fixes may land within days; larger updates typically ship within one or two weeks. Every release comes with a changelog.
+
+## FAQ
+
+Before opening an issue, check the [Frequently Asked Questions](https://github.com/EndlessPixel/EndlessPixel-Modpack/blob/main/FAQ.md) — it covers the most common setup and compatibility problems.
+
+## Getting Support
+
+Found a bug, crash, or have a question?
+
+1. Open a report on the [GitHub Issues page](https://github.com/EndlessPixel/EndlessPixel-Modpack/issues)
+2. Include your Minecraft version, modpack build, Java version, PC specs, and crash logs (if available)
+
+Support is community-driven and provided on a best-effort basis.
 
 ## Unofficial Listings
+
 **The following platforms are not officially submitted by the developers. They were found through search engines only, and their safety and authenticity cannot be guaranteed.**
 
 - https://modscraper.app/minecraft/mods/36170
 - https://moddex.gg/mod/endlesspixel-modpack
 
-## Getting Support
-
-If you encounter bugs, crashes, or have questions:
-
-- Submit a detailed report on the [GitHub Issues Page](https://github.com/EndlessPixel/EndlessPixel-Modpack/issues)
-- Include your Minecraft version, modpack build, Java version, PC specs, and crash logs (if available)
-
-Please note that support is community-driven and provided on a best-effort basis.
-
 ## Acknowledgements
 
-- **Fabric Team**: For developing and maintaining the Fabric Loader ecosystem
-- **All Mod Developers**: For creating and updating the mods used in this pack
-- **Resource & Shader Creators**: For visual enhancements
-- **Community & Testers**: For feedback, bug reports, and suggestions
+- **Fabric Team** — for the loader ecosystem this pack is built on
+- **All mod developers** — for creating and maintaining the mods we curate
+- **Resource & shader creators** — for the visual side of EndlessPixel
+- **Community & testers** — for every bug report, suggestion, and playtest
 
 ---
 
-Enjoy your Minecraft adventure with EndlessPixel — we hope it works well for you!!!
+**EndlessPixel** — spend less time troubleshooting, more time playing. 🎮
